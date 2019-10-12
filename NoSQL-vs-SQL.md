@@ -1,4 +1,4 @@
-#The differences between NoSQL and SQL
+# The differences between NoSQL and SQL
 
 I think that the main differences between a SQL and a NoSQL database such as MongoDB are the performance when working with different sizes of databases and the structure of the data stored inside of collections and tables. 
 
